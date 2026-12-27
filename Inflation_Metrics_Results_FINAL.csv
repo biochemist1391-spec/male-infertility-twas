@@ -1,0 +1,4 @@
+"Layer","N_genes.x","Lambda.x","Kurtosis.x","KS_p_value.x","Interpretation.x","N_genes.y","Lambda.y","Kurtosis.y","KS_p_value.y","Interpretation.y"
+"SMR",6488,1.0387,1.773,0.0737,"Consistent with uniform (no evidence of inflation)",6488,1.0387,1.773,0.0737,"Consistent with uniform (no evidence of inflation)"
+"TWAS_ElasticNet",9976,0.99,1.8226,0.522,"Consistent with uniform (no evidence of inflation)",9976,0.99,1.8226,0.522,"Consistent with uniform (no evidence of inflation)"
+"TWAS_MASHR",15832,1.0744,1.7946,0.00012,"Non-uniform (mild inflation or increased sensitivity)",15832,1.0744,1.7946,0.00012,"Non-uniform (mild inflation or increased sensitivity)"

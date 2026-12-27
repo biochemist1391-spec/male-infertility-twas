@@ -1,0 +1,6 @@
+gene	final_decision	twas_z	twas_p	fdr_bh	smr_z	smr_p	p_heidi	twas_rank	twas_pct_top50	smr_rank	smr_pct_top50	perm_rank	perm_percentile	perm_p	perm_p_bonf	quantitative_class	smr_class	twas_pct_top10	smr_pct_top10
+CARMIL3	PRIMARY (quantitative)	3.85	0.000117	0.861	3.49	0.000492	0.79	2.5	24.3	1	38.45	2.5	0.03	0.0	0.0	HIGH	HIGH	5.05	17.0
+RHEB	DROP (pleiotropy, HEIDI=0.019)	3.3	0.000976	0.861	3.12	0.00181	0.0188	6.5	12.1	4	24.75	6.5	0.07	0.0	0.0	HIGH	MODERATE	1.75	8.45
+SPATA20	PRIMARY (dual)	3.08	0.0021	0.861	2.87	0.00412	0.666	10.0	12.35	24	17.1	10.0	0.12	0.0	0.0	MODERATE	HIGH	1.7	5.3
+CFAP53	BIOLOGICALLY_PRIORITIZED	-3.16	0.00159	0.861	-1.75	0.0804	0.377	37.5	4.45	553	1.75	37.5	0.43	0.004	0.02	LOW	LOW	0.4	0.2
+MCOLN3	DROP (silent scRNA)	-3.04	0.00237	0.861	-2.38	0.0175	0.114	49.5	3.3	105	7.35	49.5	0.57	0.005	0.025	LOW	MODERATE	0.35	1.7

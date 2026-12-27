@@ -1,0 +1,15 @@
+analysis	status
+K-means k=5	✓
+K-means k=10	✓
+GMM	skipped
+HDBSCAN	✓
+PCA	✓
+UMAP	✓
+Rank mean	✓
+Rank Borda	✓
+Rank TOPSIS	✓
+Rank RRA	skipped
+Random Forest	✓
+XGBoost	✓
+LogReg	✓
+Isolation Forest	✓

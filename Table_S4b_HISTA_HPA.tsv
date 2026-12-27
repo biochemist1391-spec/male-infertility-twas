@@ -1,0 +1,6 @@
+Gene	HISTA_annotation	HPA_RNA_testis	HPA_IHC_testis	HPA_reliability
+SPATA20	Germ-cell specific	Expressed in all	Approved (2 Ab): spermatids strong	Approved
+CFAP53	Germ-cell specific	Tissue enriched (testis)	Supported (1 Ab): spermatids + Sertoli + Leydig	Supported (off-target caveat)
+RHEB	Broad	87.2 TPM (housekeeping)	Uncertain: Leydig low / ducts not detected	Uncertain
+CARMIL3	Not annotated	nTPM 12.5 (Medium)	No testis IHC data (HPA030596 available)	—
+MCOLN3	Silent	—	—	—

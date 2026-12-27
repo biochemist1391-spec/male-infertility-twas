@@ -1,0 +1,4 @@
+association_id	p_value	beta	risk_frequency	rs_id	efo_trait	reported_trait	mapped_genes	gene
+162804348	2e-143	0.63 unit decrease	0.371769	17:50547162	protein measurement	Spermatogenesis-associated protein 20 levels	SPATA20	SPATA20
+104572011	0	0.783 unit increase	0.64	17:50548567	spermatogenesis-associated protein 20 measurement	Spermatogenesis-associated protein 20 levels	SPATA20	SPATA20
+102531376	9e-24	0.25 unit decrease	0.376	17:50547162	spermatogenesis-associated protein 20 measurement	Spermatogenesis-associated protein 20 levels (SPATA20.11117.2.3)	SPATA20	SPATA20

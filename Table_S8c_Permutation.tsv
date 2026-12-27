@@ -1,0 +1,6 @@
+gene	layer	observed_rank	observed_percentile	null_median_rank	null_5th_pct	null_1st_pct	empirical_p	bonferroni_p	significant_bonf
+CARMIL3	TWAS_EN_MASHR_rankavg	2.5	0.029	4262.5	701.8	228.1	0	0	TRUE
+RHEB	TWAS_EN_MASHR_rankavg	6.5	0.075	4561.5	629.1	148.9	0	0	TRUE
+SPATA20	TWAS_EN_MASHR_rankavg	10	0.115	4686.5	730.1	225.7	0	0	TRUE
+CFAP53	TWAS_EN_MASHR_rankavg	37.5	0.432	4444.25	690.6	153.8	0.004	0.02	TRUE
+MCOLN3	TWAS_EN_MASHR_rankavg	49.5	0.57	4390	567.6	134	0.005	0.025	TRUE
